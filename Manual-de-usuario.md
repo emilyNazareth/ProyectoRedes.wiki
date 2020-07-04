@@ -1,19 +1,30 @@
 Una vez descargado el proyecto en su computador debe realizar una serie de pasos que se le detallaran a continuación para poder ejecutarlo:
-
+# Ejecutar el servidor FTP
  1. Abra Netbeans y seleccione la opción File->Open Project
 
- 
-![](C:\Users\emily\Desktop\Imagenes Rdes)
-# Pasos para ejecutar los programas:
+![alt text](https://i.ibb.co/XSGyYJ1/1.png)
 
-### **Primero debe iniciar el servidor**
-1. Ejecute el proyecto FTPServer 
-2.  Para iniciar el servidor debe presionar el botón Start
-3. En la sección Create user indique el usuario y contraseña para crear un nuevo usuario, el servidor debe estar iniciado para poder crear usuarios 
-4. Para detener el servidor solo debe cerrar la ventana
+2.Seleccione la carpeta donde guardo el proyecto clonado anteriormente de github y seleccione el que se llama FTPServer  
 
-### **Iniciando el cliente**
-1. Ejecute el proyecto cliente
-2. Es necesario hacer log-in con un usuario previamente registrado en el servidor
-3. En la parte izquierda de la interfaz se encontrará por defecto en el directorio documentos donde puede seleccionar un archivo y subirlo al servidor.
-4. En la parte derecha de la interfaz está la carpeta del usuario en el server en donde puede seleccionar un archivo y descargarlo a la carpeta de documentos
+![alt text](https://i.ibb.co/KGmGytZ/2.png)
+
+3.Al extender el arbol dando doble click sobre FTPServer seleccione Source Packages->main.java.cr.ac.ucr.redes.ftpserver->ServerFTP.java y click izuqierdo Run File tomara unos segundos.
+
+![alt text](https://i.ibb.co/KXQwPyG/3.png)
+
+4. Se desplegara una ventana como la que se muestra a continuación
+
+![alt text](https://i.ibb.co/YXB4NyL/4.png)
+
+5. Presione el boton que dice Start y ahora se mostrara deshabilitado , esto significa que el servidor ya esta corriendo 
+
+![alt text](https://i.ibb.co/4p3rHTT/5.png)
+
+6. El siguiente paso es crear los usuarios para eso utilizaremos la seccion Create User, en Username indique el nombre que usted desee ponerlo al usuario y en el campo Password digite la contraseña que desee luego presione el botón Create, al hacerlo los campos volverán a estar en blanco lo cual indica que su usuario ya fue creado
+
+![alt text](https://i.ibb.co/nRt4d3r/6.png)
+
+
+
+
+
