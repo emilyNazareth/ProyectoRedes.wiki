@@ -1,15 +1,7 @@
-Welcome to the ProyectoRedes wiki!
+## Proyecto 1 del curso IF-5000 Redes y comunicaciones de datos
 
-# Pasos para ejecutar los programas:
+### Descripcion:
 
-### **Primero debe iniciar el servidor**
-1. Ejecute el proyecto FTPServer 
-2.  Para iniciar el servidor debe presionar el botón Start
-3. En la sección Create user indique el usuario y contraseña para crear un nuevo usuario, el servidor debe estar iniciado para poder crear usuarios 
-4. Para detener el servidor solo debe cerrar la ventana
+Este proyecto es una aplicación básica que ejemplifica el funcionamiento de un sistema Cliente/Servidor FTP, en este caso utilizando librerias de Apache.
 
-### **Iniciando el cliente**
-1. Ejecute el proyecto cliente
-2. Es necesario hacer log-in con un usuario previamente registrado en el servidor
-3. En la parte izquierda de la interfaz se encontrará por defecto en el directorio documentos donde puede seleccionar un archivo y subirlo al servidor.
-4. En la parte derecha de la interfaz está la carpeta del usuario en el server en donde puede seleccionar un archivo y descargarlo a la carpeta de documentos
+El sistema cuenta con dos proyectos hechos en Java con el IDENetBeans, uno es el Servidor que útiliza Maven para que administre las librerias necesarias y dependencias mientras que el cliente útiliza commons-net-3.6. 
