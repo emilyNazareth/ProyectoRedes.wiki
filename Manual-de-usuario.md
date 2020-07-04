@@ -47,7 +47,7 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 ![alt text](https://i.ibb.co/py8fTFv/10.png)
 
-4. Se desplegara una ventana como la que se muestra a continuación presione OK
+4. Se desplegara una ventana como la que se muestra a continuación 
 
 ![alt text](https://i.ibb.co/LgJ1Tjs/11.png)
 
@@ -92,9 +92,21 @@ En la interfaz se observara el siguiente mensaje presione OK
 
 ![alt text](https://i.ibb.co/smFN9fx/18.png)
 
-10.Al extender la carpeta Document podrá observar donde aparece el archivo iisstart.html 
+10.Al extender la carpeta Document podrá observar donde aparece el archivo iisstart.html que acaba de enviar 
 
-![alt text](https://i.ibb.co/smFN9fx/18.pnghttps://i.ibb.co/dk8b1ry/19.png)
+![alt text](https://i.ibb.co/dk8b1ry/19.png)
+
+11. En caso de querer ingresar con otro usuario puede presionar el boton Log out y repetir todo el proceso desde el punto 5 de la seccion Ejecutar el cliente
+
+![alt text](https://i.ibb.co/DLcLS0B/20.png)
+
+12.Para cerrar la aplicación solo debe dar click en la x ubicada en la parte superior derecha de la ventana
+
+![alt text](https://i.ibb.co/Ms2z7nf/21.png)
+
+13.Para detener el servidor se hace de la misma manera solo debe dar click en la x ubicada en la parte superior derecha de la ventana y ya el servidor dejara de correr 
+
+![alt text](https://i.ibb.co/JtRNPy4/22.png)
 
 
 
