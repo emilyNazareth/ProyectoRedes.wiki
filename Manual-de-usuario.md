@@ -63,4 +63,36 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 **Asegúrese de que ingreso los mismos datos  de username y password que uso a la hora crear el usuario en el FTPServer ** ya que uno de los dos campos no coinciden 
 
+7. Lo que esta indicando la flecha de color rojo al lado izquierdo corresponde a la carpeta que carga por defecto de nuestro computador en este caso documentos por otro lado lo que esta indicando la flecha de color morado a la derecha hace referencia a la carpeta cuyo nomnbre es el del usuario con le que se hizo log in de momento vacía porque no contiene ningún archivo
+
+![alt text](https://i.ibb.co/2nPGYzx/14.png)
+
+8. Para subir un archivo es decir pasar un archivo ubicado en documentos a nuestra carpeta de usuario se hace de la siguiente manera:
+     
+8.1 Doble click sobre la carpeta Documents 
+8.2 Para seleccionar el archivo que desea subir solo búsquelo y luego  click  
+8.3 Por ultimo presione el botón Subir 
+
+![alt text](https://i.ibb.co/4RLcVRm/15.png)
+
+Luego de mostrarle el mensaje podrá del lado derecho dar doble click a la carpeta y encontrará el archivo que acaba de subir, puede repetir el procedimiento en caso de querer subir mas archivos a la carpeta del usuario
+
+![alt text](https://i.ibb.co/sb5Tvd4/16.png)
+
+9. En caso de querer enviar cosas que están en la carpeta del usuario a la carpeta Documents de nuestro computador debe hacer lo siguiente:
+9.1 Doble click para extender la carpeta del usuario y ver su contenido
+8.2 Para seleccionar el archivo que desea subir solo búsquelo y luego  click  
+8.3 Por ultimo presione el botón Descargar 
+
+![alt text](https://i.ibb.co/PQh0SLm/17.png)
+
+En este caso se selecciono el archivo con el nombre iisstart.html que se subió previamente y se envió a la carpeta Documents
+
+En la interfaz se observara el siguiente mensaje 
+
+![alt text](https://i.ibb.co/smFN9fx/18.png)
+
+
+ 
+
 
