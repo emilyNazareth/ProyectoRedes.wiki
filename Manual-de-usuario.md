@@ -1,5 +1,9 @@
-Welcome to the ProyectoRedes wiki!
+Una vez descargado el proyecto en su computador debe realizar una serie de pasos que se le detallaran a continuación para poder ejecutarlo:
 
+ 1. Abra Netbeans y seleccione la opción File->Open Project
+
+ 
+![](C:\Users\emily\Desktop\Imagenes Rdes)
 # Pasos para ejecutar los programas:
 
 ### **Primero debe iniciar el servidor**
