@@ -47,7 +47,7 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 ![alt text](https://i.ibb.co/py8fTFv/10.png)
 
-4. Se desplegara una ventana como la que se muestra a continuación
+4. Se desplegara una ventana como la que se muestra a continuación presione OK
 
 ![alt text](https://i.ibb.co/LgJ1Tjs/11.png)
 
@@ -88,9 +88,14 @@ Luego de mostrarle el mensaje podrá del lado derecho dar doble click a la carpe
 
 En este caso se selecciono el archivo con el nombre iisstart.html que se subió previamente y se envió a la carpeta Documents
 
-En la interfaz se observara el siguiente mensaje 
+En la interfaz se observara el siguiente mensaje presione OK
 
 ![alt text](https://i.ibb.co/smFN9fx/18.png)
+
+10.Al extender la carpeta Document podrá observar donde aparece el archivo iisstart.html 
+
+![alt text](https://i.ibb.co/smFN9fx/18.pnghttps://i.ibb.co/dk8b1ry/19.png)
+
 
 
  
