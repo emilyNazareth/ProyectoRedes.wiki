@@ -24,7 +24,8 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 ![alt text](https://i.ibb.co/nRt4d3r/6.png)
 
+7.Para verificar que su usuario se creo correctamente puede ir a el escritorio de su computadora ahí encontrara una carpeta con el nombre ftp y adentro una carpeta con el nombre que usted dígito a la hora de crear el usuario 
 
-
+![alt text](https://i.ibb.co/kDPHcLz/7.png)
 
 
